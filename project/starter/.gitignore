@@ -6,3 +6,6 @@ scripts/*
 agentcore_config.json
 output_eval_dataset.jsonl
 venv/
+venv/
+__pycache__/
+agentcore_config.json
