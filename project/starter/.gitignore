@@ -5,3 +5,4 @@ demo_guides/*
 scripts/*
 agentcore_config.json
 output_eval_dataset.jsonl
+venv/
